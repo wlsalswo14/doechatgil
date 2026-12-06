@@ -1,18 +1,18 @@
 {
- "items_total": 641,
+ "items_total": 642,
  "date_range": [
   "2012-03-03",
-  "2026-11-18"
+  "2026-11-29"
  ],
  "y2026": {
-  "n": 99,
+  "n": 100,
   "status": {
-   "kept": 1,
+   "kept": 2,
    "transferred": 69,
    "returned": 29
   },
-  "transferred_pct": 69.7,
-  "returned_pct": 29.3,
+  "transferred_pct": 69.0,
+  "returned_pct": 29.0,
   "contacted_in_transferred": 4
  },
  "transfers_2026": {
@@ -51,7 +51,7 @@
   "차key",
   "차키"
  ],
- "places_since2016": 200,
+ "places_since2016": 201,
  "recall": {
   "ko_pct": 37.3,
   "en_pct": 0.0,
@@ -111,18 +111,18 @@
   }
  },
  "weekend_pct": {
-  "since2016": 44.7,
-  "y2026": 32.3
+  "since2016": 44.8,
+  "y2026": 33.0
  },
  "post_lag_2025plus": {
-  "n": 146,
-  "within1_pct": 79.5,
-  "within3_pct": 97.3
+  "n": 147,
+  "within1_pct": 78.9,
+  "within3_pct": 96.6
  },
  "venue_near_2026": 7,
  "kspodome_centers": {
   "meeting": 11,
   "peace": 3
  },
- "kept_now": 1
+ "kept_now": 2
 }
