@@ -1,18 +1,19 @@
 {
- "items_total": 642,
+ "items_total": 643,
  "date_range": [
   "2012-03-03",
-  "2026-11-29"
+  "2026-12-07"
  ],
  "y2026": {
-  "n": 100,
+  "n": 101,
   "status": {
+   "contacted": 1,
    "kept": 2,
    "transferred": 69,
    "returned": 29
   },
-  "transferred_pct": 69.0,
-  "returned_pct": 29.0,
+  "transferred_pct": 68.3,
+  "returned_pct": 28.7,
   "contacted_in_transferred": 4
  },
  "transfers_2026": {
@@ -36,7 +37,7 @@
    "관할 경찰서": 6
   }
  },
- "names_since2016": 74,
+ "names_since2016": 75,
  "carkey_variants": [
   "스마트 KEY",
   "스마트 키",
@@ -51,7 +52,7 @@
   "차key",
   "차키"
  ],
- "places_since2016": 201,
+ "places_since2016": 202,
  "recall": {
   "ko_pct": 37.3,
   "en_pct": 0.0,
@@ -111,12 +112,12 @@
   }
  },
  "weekend_pct": {
-  "since2016": 44.8,
-  "y2026": 33.0
+  "since2016": 44.7,
+  "y2026": 32.7
  },
  "post_lag_2025plus": {
-  "n": 147,
-  "within1_pct": 78.9,
+  "n": 148,
+  "within1_pct": 79.1,
   "within3_pct": 96.6
  },
  "venue_near_2026": 7,
@@ -124,5 +125,5 @@
   "meeting": 11,
   "peace": 3
  },
- "kept_now": 2
+ "kept_now": 3
 }
