@@ -1,19 +1,19 @@
 {
- "items_total": 643,
+ "items_total": 644,
  "date_range": [
   "2012-03-03",
-  "2026-12-07"
+  "2026-12-13"
  ],
  "y2026": {
-  "n": 101,
+  "n": 102,
   "status": {
+   "returned": 30,
    "contacted": 1,
    "kept": 2,
-   "transferred": 69,
-   "returned": 29
+   "transferred": 69
   },
-  "transferred_pct": 68.3,
-  "returned_pct": 28.7,
+  "transferred_pct": 67.6,
+  "returned_pct": 29.4,
   "contacted_in_transferred": 4
  },
  "transfers_2026": {
@@ -112,12 +112,12 @@
   }
  },
  "weekend_pct": {
-  "since2016": 44.7,
-  "y2026": 32.7
+  "since2016": 44.9,
+  "y2026": 33.3
  },
  "post_lag_2025plus": {
-  "n": 148,
-  "within1_pct": 79.1,
+  "n": 149,
+  "within1_pct": 79.2,
   "within3_pct": 96.6
  },
  "venue_near_2026": 7,
