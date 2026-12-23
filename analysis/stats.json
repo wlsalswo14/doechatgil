@@ -9,15 +9,14 @@
   "status": {
    "returned": 30,
    "contacted": 1,
-   "kept": 2,
-   "transferred": 69
+   "transferred": 71
   },
-  "transferred_pct": 67.6,
+  "transferred_pct": 69.6,
   "returned_pct": 29.4,
   "contacted_in_transferred": 4
  },
  "transfers_2026": {
-  "n": 10,
+  "n": 11,
   "gaps": [
    30,
    27,
@@ -27,13 +26,14 @@
    28,
    29,
    35,
-   35
+   35,
+   34
   ],
-  "mean": 31.2,
+  "mean": 31.5,
   "min": 20,
   "max": 42,
   "stations": {
-   "송파경찰서": 4,
+   "송파경찰서": 5,
    "관할 경찰서": 6
   }
  },
@@ -125,5 +125,5 @@
   "meeting": 11,
   "peace": 3
  },
- "kept_now": 3
+ "kept_now": 1
 }
